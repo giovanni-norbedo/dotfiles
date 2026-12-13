@@ -29,13 +29,39 @@ return {
           end
         end,
       })
-      vim.cmd("colorscheme oxocarbon")
     end,
   },
   {
-    "LazyVim/LazyVim",
+    "AstroNvim/astroui",
     opts = {
       colorscheme = "oxocarbon",
     },
+  },
+  {
+    "Julian/lean.nvim",
+    event = { "BufReadPre *.lean", "BufNewFile *.lean" },
+    dependencies = {
+      "neovim/nvim-lspconfig",
+      "nvim-lua/plenary.nvim",
+    },
+    opts = { mappings = true },
+    keys = {
+      { "<leader>iv", ":LeanInfoviewToggle<CR>", desc = "Toggle Lean Infoview" },
+    },
+  },
+  {
+    "mg979/vim-visual-multi",
+    branch = "master",
+    init = function()
+      vim.g.VM_default_mappings = 1
+      vim.g.VM_maps = {
+        ["Find Under"] = "<C-d>",
+        ["Find Subword Under"] = "<C-d>",
+        ["Add Cursor Down"] = "<C-Down>",
+        ["Add Cursor Up"] = "<C-Up>",
+        ["Undo"] = "u",
+        ["Redo"] = "<C-r>",
+      }
+    end,
   },
 }

@@ -4,7 +4,6 @@ export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/.elan/bin:$PATH"
 export PATH="$HOME/.npm-global/bin:$PATH"
-export PATH="$HOME/.foundry/bin:$PATH"
 
 export EDITOR="nvim"
 export VISUAL="nvim"
@@ -148,9 +147,11 @@ zmd() {
     fi
 }
 
-if command -v fastfetch &> /dev/null; then
-    fastfetch
-fi
+fightlist() { local p='printf %s {2}|tr \\37 \\n'; fzf --reverse -d $'\t' --with-nth=1 --preview="$p" --bind="enter:become($p)" -q "$*" < ~/.local/share/fightlist/db; }
+
+# if command -v fastfetch &> /dev/null; then
+#     fastfetch
+# fi
 
 if [ -f /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]; then
     source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

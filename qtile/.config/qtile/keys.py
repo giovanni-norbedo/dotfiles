@@ -53,6 +53,12 @@ keys = [
         desc="clipboard manager",
     ),
     Key(
+        [mod, "shift"],
+        "v",
+        lazy.spawn(os.path.expanduser("~/.config/qtile/scripts/clear_clipboard.sh")),
+        desc="clear clipboard",
+    ),
+    Key(
         [mod],
         "q",
         lazy.spawn("rofi -show window -theme ~/.config/rofi/launcher.rasi"),

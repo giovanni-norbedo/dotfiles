@@ -1,5 +1,6 @@
 import os
 import subprocess
+
 from libqtile import bar, widget
 from libqtile.config import Screen
 from libqtile.lazy import lazy

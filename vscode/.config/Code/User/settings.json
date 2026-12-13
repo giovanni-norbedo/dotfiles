@@ -13,8 +13,10 @@
     },
     "workbench.browser.openLocalhostLinks": false,
     "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
         "{hexdiff}:/**/*.*": "hexEditor.hexedit",
-        "*.bin": "hexEditor.hexedit"
+        "*.bin": "hexEditor.hexedit",
+        "*.woff2": "hexEditor.hexedit"
     },
     "[markdown]": {
         "editor.defaultFormatter": "yzhang.markdown-all-in-one"
@@ -26,11 +28,11 @@
     },
     "workbench.iconTheme": "material-icon-theme",
     "github.copilot.enable": {
-        "*": true,
+        "*": false,
         "plaintext": false,
-        "markdown": true,
+        "markdown": false,
         "scminput": false,
-        "python": true
+        "python": false
     },
     "github.copilot.nextEditSuggestions.enabled": false,
     "github.copilot.nextEditSuggestions.fixes": false,
@@ -60,7 +62,6 @@
     "inlineChat.affordance": "off",
     "workbench.secondarySideBar.defaultVisibility": "hidden",
     "editor.minimap.enabled": false,
-    "breadcrumbs.enabled": false,
     "workbench.startupEditor": "none",
     "workbench.tips.enabled": false,
     "workbench.layoutControl.enabled": false,
@@ -68,5 +69,6 @@
     "window.menuBarVisibility": "toggle",
     "r.libPaths": [
         "/home/venpy/.local/share/R/x86_64-pc-linux-gnu-library/4.6"
-    ]
+    ],
+    "workbench.editor.empty.hint": "hidden"
 }
